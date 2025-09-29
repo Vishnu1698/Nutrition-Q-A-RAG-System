@@ -1,0 +1,12 @@
+# env and secrets
+.env
+.env.*
+*.env
+
+# Next.js / Node
+node_modules/
+.next/
+
+# Python
+.venv*/
+__pycache__/
